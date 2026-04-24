@@ -1,0 +1,21 @@
+numpy
+opencv-python
+pillow
+tqdm
+scipy
+
+# Face detection
+mediapipe==0.10.9
+
+# Face tracking
+deep-sort-realtime
+
+# Audio
+librosa
+soundfile
+
+# Metadata
+ffmpeg-python
+
+# Parallel processing helpers
+joblib
